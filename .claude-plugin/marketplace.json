@@ -1,0 +1,8 @@
+{
+  "name": "iqbal-kit",
+  "description": "Kit Claude Code pribadi",
+  "owner": { "name": "iqbalatma" },
+  "plugins": [
+    { "name": "kit-iqbal", "description": "Hook dan pengaturan pribadi", "source": "./kit-iqbal", "category": "productivity" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Kit pribadi Iqbal",
+  "description": "Plugin, hook, dan program yang saya pakai di setiap laptop",
+  "required": ["kit-iqbal", "ponytail@ponytail", "warp@claude-code-warp"],
+  "recommended": [],
+  "marketplaces": {
+    "ponytail": "dietrichgebert/ponytail",
+    "claude-code-warp": "warpdotdev/claude-code-warp"
+  },
+  "requires": [
+    { "cmd": "rtk", "install": "brew install rtk && rtk init -g", "note": "Hemat token output Bash; rtk init -g memasang hook dan RTK.md" },
+    { "cmd": "~/.config/iterm2/cc-status", "install": "", "note": "Status Claude di iTerm2; dipasang dari integrasi Claude Code di iTerm2" }
+  ]
+}
